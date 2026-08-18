@@ -143,7 +143,7 @@ export default function DashboardClient({
                   <Pie data={activeBreakdown} dataKey="amount" nameKey="name" innerRadius="60%" outerRadius="95%" paddingAngle={2}>
                     {activeBreakdown.map((e) => <Cell key={e.id} fill={e.color} />)}
                   </Pie>
-                  <Tooltip formatter={(v: number, n: string) => [formatMoney(v), n]} />
+                  <Tooltip formatter={(v: any, n: any) => [formatMoney(Number(v)), n]} />
                 </PieChart>
               </ResponsiveContainer>
             </div>
